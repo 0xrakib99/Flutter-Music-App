@@ -24,7 +24,7 @@ class MiniPlayer extends StatelessWidget {
       return GestureDetector(
         onTap: () {
           Get.to(
-                () => const PlayerScreen(),
+                () =>  PlayerScreen(),
           );
         },
 
